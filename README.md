@@ -40,12 +40,11 @@ Only with caution. Bannu passes the 50-household rule, but its 7.5% estimate has
 ![Original](figures/q5_original_quantile.svg)
 
 Three weaknesses:
-1. **Classification:** the top quantile class (21.1–58.8%) makes very different districts look alike.
-2. **Sample size and uncertainty:** 108 of 126 districts have 95% intervals crossing a class break, but colours look certain.
-3. **Area:** large districts dominate the eye, while small urban districts are hard to see.
-
+1.The top quantile class (21.1–58.8%) makes very different districts look alike.
+2.The colours look certain, although 108 of 126 districts have 95% intervals crossing a class break.
+3.Large districts dominate the eye, while small urban districts are hard to see.
 ![Redesign](figures/q5_redesign_intervals.svg)
 
-The most serious weakness is false precision. The redesign ranks every district and shows its 95% interval and sample size. It reveals that many neighbouring ranks and colour classes cannot be clearly distinguished: the median interval is about 6.9 points either side. It also shows actual differences within the top class. It gives up geography, so readers cannot see regional clusters, and it is longer and slower to read than a map.
+The redesign ranks all 126 surveyed districts by their share of food-insecure households and shows each district's 95% interval and sample size. It makes uncertainty visible: the median interval extends about 6.9 percentage points either side, so many neighbouring ranks and colour classes cannot be clearly distinguished. It also reveals differences within the top quantile class that a single colour hides. In exchange, it gives up geography. Readers cannot see regional clusters or locate unsurveyed areas, and the chart is longer and slower to read than a map.
 
-*Intervals: weighted ratio estimator, clustered by PSU, ±1.96 standard errors, truncated at 0 and 100; survey strata are not included.*
+
