@@ -28,7 +28,7 @@ The quantile map puts roughly 25 districts in each colour, so its darkest shade 
 
 ![Q3](figures/q3_district_vs_province.svg)
 
-The province map hides large gaps inside each province. Punjab averages 12.7%, yet Layyah is at 41.0% and Gujrat only 2.0%. Balochistan's 20.9% also understates Awaran (58.8%, though based on just 46 households) and overstates Sherani (1.9%, from 26 households).
+A province-wide average can hide big differences between districts. Punjab stands at 12.7%, but Layyah is as high as 41.0% while Gujrat is just 2.0%. In Balochistan, the 20.9% figure makes things look much better than they are in Awaran (58.8%, based on only 46 households) and much worse than in Sherani (1.9%, from 26 households).
 
 ## Q4. Focus district: Bannu
 - Share **7.49%**; **95** households (92 with a FIES score).
