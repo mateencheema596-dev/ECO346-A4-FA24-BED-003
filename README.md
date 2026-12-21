@@ -34,7 +34,7 @@ A province-wide average can hide big differences between districts. Punjab stand
 - Share **7.49%**; **95** households (92 with a FIES score).
 - Quantile class **2**; Fisher–Jenks class **1**.
 
-Bannu has enough households to colour under the 50-household rule, but its estimate is imprecise: the 95% interval is about 2.1% to 12.8%. Readers should know this. Its class also depends on the method; at 7.49% it sits exactly on the top edge of Fisher–Jenks class 1.
+Only with caution. Bannu passes the 50-household rule, but its 7.5% estimate has a 95% interval of about 2.1% to 12.8%. That range spans quantile classes 1–3 and Fisher–Jenks classes 1–2. Readers should treat its map colour as indicative, not as a firm ranking against similar districts.
 
 ## Q5. Critique and redesign
 ![Original](figures/q5_original_quantile.svg)
