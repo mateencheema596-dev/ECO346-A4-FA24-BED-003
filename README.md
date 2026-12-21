@@ -16,7 +16,7 @@ Focus district: k = ((3 − 1) mod 126) + 1 = 3, **Bannu** (code 103, Khyber Pak
 | Quantile | 0.66 | 6.37, 9.72, 14.33, 21.06, 58.78 | 26, 25, 25, 25, 25 |
 | Fisher–Jenks | 0.66 | 7.49, 14.80, 23.03, 31.97, 58.78 | 34, 44, 31, 12, 5 |
 
-Quantile breaks put about 25 districts in each colour, so the darkest class stretches from 21.1% to 58.8%. Fisher–Jenks groups similar values, leaving only five districts above 32% in the darkest class. I would publish Fisher–Jenks because it separates the severe cases from districts that are only moderately high.
+The quantile map puts roughly 25 districts in each colour, so its darkest shade covers everything from 21.1% to 58.8%. Fisher–Jenks groups districts with similar figures together, and only five, all above 32%, end up in the darkest shade. I'd publish the Fisher–Jenks map, since it makes the severe cases stand out from those that are just fairly high.
 
 ## Q3. Province against district
 | Province | Food-insecure households |
